@@ -1,0 +1,160 @@
+{
+  "createdAt": "2026-12-03T12:56:11.654Z",
+  "results": [
+    {
+      "name": "demo login owner@kaapikudla.demo",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "demo login lead@kaapikudla.demo",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "demo login agent@kaapikudla.demo",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "demo login analyst@kaapikudla.demo",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "demo login owner@ilkalloom.demo",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "demo login owner@glowleaf.demo",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "demo login admin@uttara.demo",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "wrong password rejected",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "analyst inbox denied",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "owner admin denied",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "cross-brand order ID isolated",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "public persona list omits private facts",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "en unverified facts blocked",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "en verified order reply",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "en visitor conversation binding",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "hi unverified facts blocked",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "hi verified order reply",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "hi visitor conversation binding",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "kn unverified facts blocked",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "kn verified order reply",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "kn visitor conversation binding",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "handoff reaches human lane",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "human reply saved",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "takeover pauses AI",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "support lead cannot invite owner",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "real recovery has generic response",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "draft article stays unpublished",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "dispute removes one count",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "owner scoped reset restores demo",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "other brand survives reset",
+      "status": "pass",
+      "details": ""
+    },
+    {
+      "name": "demo admin limited to seven identities",
+      "status": "pass",
+      "details": ""
+    }
+  ]
+}

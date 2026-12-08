@@ -1,0 +1,11 @@
+{
+  "completedAt": "2026-12-03T12:52:46.394Z",
+  "type": "managed independent security recheck",
+  "open": { "critical": 0, "high": 0, "medium": 0, "low": 0 },
+  "knownFindingsResolved": 8,
+  "scope": "Recheck of previously identified findings with review for new issues; not a security certification.",
+  "postReviewFunctionalChanges": [
+    "Preserve validated draft/published knowledge status in create/update persistence.",
+    "Preserve an existing bearer token when authenticated invitation acceptance returns no new token."
+  ]
+}

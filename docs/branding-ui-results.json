@@ -1,0 +1,2183 @@
+{
+  "createdAt": "2026-12-04T05:45:31.602Z",
+  "origin": "http://127.0.0.1:3000",
+  "scope": "Branding/footer audit for landing, login, privacy, public chat, app, admin and 404 at 360px and 1440px in light and dark themes.",
+  "attributionUrl": "https://www.mydesignnexus.in/",
+  "guidePlayback": {
+    "status": "pass",
+    "checked": true,
+    "duration": 242.44,
+    "expectedDuration": 242.44,
+    "captionsTrack": true,
+    "chaptersTrack": true,
+    "chapterButtonsInitiallyDisabled": true,
+    "chapterButtonsEnabled": true,
+    "seek": {
+      "requestedStart": 12.34,
+      "actual": 12.530206,
+      "withinTwoSeconds": true
+    },
+    "errors": [],
+    "textTrackKinds": [
+      "captions",
+      "chapters"
+    ]
+  },
+  "results": [
+    {
+      "route": "/",
+      "name": "landing",
+      "width": 360,
+      "theme": "light",
+      "status": "fail",
+      "errors": [
+        "8 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/",
+        "actual": "/",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 41,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Log in",
+            "width": 33,
+            "height": 44
+          },
+          {
+            "tag": "a",
+            "text": "See the product proof",
+            "width": 156,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "Start free",
+            "width": 286,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "Start free",
+            "width": 286,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "Start free",
+            "width": 286,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 97,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Terms",
+            "width": 35,
+            "height": 44
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "landing-360-light.png"
+    },
+    {
+      "route": "/login",
+      "name": "login",
+      "width": 360,
+      "theme": "light",
+      "status": "fail",
+      "errors": [
+        "3 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/login",
+        "actual": "/login",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 17,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Privacy",
+            "width": 38,
+            "height": 44
+          },
+          {
+            "tag": "a",
+            "text": "Terms",
+            "width": 33,
+            "height": 44
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "login-360-light.png"
+    },
+    {
+      "route": "/privacy",
+      "name": "privacy",
+      "width": 360,
+      "theme": "light",
+      "status": "fail",
+      "errors": [
+        "3 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/privacy",
+        "actual": "/privacy",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 5,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 18
+          },
+          {
+            "tag": "a",
+            "text": "Terms",
+            "width": 35,
+            "height": 44
+          },
+          {
+            "tag": "a",
+            "text": "Home",
+            "width": 36,
+            "height": 44
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "privacy-360-light.png"
+    },
+    {
+      "route": "/chat/kaapi-kudla",
+      "name": "publicchat",
+      "width": 360,
+      "theme": "light",
+      "status": "fail",
+      "errors": [
+        "9 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/chat/kaapi-kudla",
+        "actual": "/chat/kaapi-kudla",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 16,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Open workspace",
+            "width": 119,
+            "height": 24
+          },
+          {
+            "tag": "select",
+            "text": "Anu Thomas · PuneAsha Menon · BengaluruHarish Gowda · HyderabadIrfan Shaikh · Pu",
+            "width": 328,
+            "height": 43
+          },
+          {
+            "tag": "select",
+            "text": "Englishहिन्दी · Hindiಕನ್ನಡ · Kannada",
+            "width": 328,
+            "height": 43
+          },
+          {
+            "tag": "button",
+            "text": "Where is my order?",
+            "width": 169,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Return or exchange",
+            "width": 169,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Ask a product question",
+            "width": 191,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Talk to a person",
+            "width": 147,
+            "height": 42
+          },
+          {
+            "tag": "a",
+            "text": "Made with Uttara",
+            "width": 94,
+            "height": 24
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "publicchat-360-light.png"
+    },
+    {
+      "route": "/app",
+      "name": "app",
+      "width": 360,
+      "theme": "light",
+      "status": "fail",
+      "errors": [
+        "8 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/app",
+        "actual": "/app",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 29,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "Reset any time",
+            "width": 83,
+            "height": 14
+          },
+          {
+            "tag": "a",
+            "text": "Open inbox",
+            "width": 86,
+            "height": 25
+          },
+          {
+            "tag": "a",
+            "text": "AMAsha Menon",
+            "width": 132,
+            "height": 34
+          },
+          {
+            "tag": "a",
+            "text": "NKNaveen Kumar",
+            "width": 132,
+            "height": 34
+          },
+          {
+            "tag": "a",
+            "text": "SRSahana Rao",
+            "width": 132,
+            "height": 34
+          },
+          {
+            "tag": "a",
+            "text": "ISIrfan Shaikh",
+            "width": 132,
+            "height": 34
+          },
+          {
+            "tag": "a",
+            "text": "View intent analytics",
+            "width": 16,
+            "height": 16
+          },
+          {
+            "tag": "a",
+            "text": "View activity log",
+            "width": 116,
+            "height": 24
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "app-360-light.png"
+    },
+    {
+      "route": "/admin",
+      "name": "admin",
+      "width": 360,
+      "theme": "light",
+      "status": "pass",
+      "errors": [],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/admin",
+        "actual": "/admin",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 12,
+        "violations": []
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "admin-360-light.png"
+    },
+    {
+      "route": "/branding-audit-missing-route",
+      "name": "404",
+      "width": 360,
+      "theme": "light",
+      "status": "fail",
+      "errors": [
+        "3 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/branding-audit-missing-route",
+        "actual": "/branding-audit-missing-route",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 7,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 18
+          },
+          {
+            "tag": "a",
+            "text": "Terms",
+            "width": 35,
+            "height": 44
+          },
+          {
+            "tag": "a",
+            "text": "Home",
+            "width": 36,
+            "height": 44
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "404-360-light.png"
+    },
+    {
+      "route": "/",
+      "name": "landing",
+      "width": 360,
+      "theme": "dark",
+      "status": "fail",
+      "errors": [
+        "8 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/",
+        "actual": "/",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 41,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Log in",
+            "width": 33,
+            "height": 44
+          },
+          {
+            "tag": "a",
+            "text": "See the product proof",
+            "width": 156,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "Start free",
+            "width": 286,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "Start free",
+            "width": 286,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "Start free",
+            "width": 286,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 97,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Terms",
+            "width": 35,
+            "height": 44
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "landing-360-dark.png"
+    },
+    {
+      "route": "/login",
+      "name": "login",
+      "width": 360,
+      "theme": "dark",
+      "status": "fail",
+      "errors": [
+        "3 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/login",
+        "actual": "/login",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 17,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Privacy",
+            "width": 38,
+            "height": 44
+          },
+          {
+            "tag": "a",
+            "text": "Terms",
+            "width": 33,
+            "height": 44
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "login-360-dark.png"
+    },
+    {
+      "route": "/privacy",
+      "name": "privacy",
+      "width": 360,
+      "theme": "dark",
+      "status": "fail",
+      "errors": [
+        "3 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/privacy",
+        "actual": "/privacy",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 5,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 18
+          },
+          {
+            "tag": "a",
+            "text": "Terms",
+            "width": 35,
+            "height": 44
+          },
+          {
+            "tag": "a",
+            "text": "Home",
+            "width": 36,
+            "height": 44
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "privacy-360-dark.png"
+    },
+    {
+      "route": "/chat/kaapi-kudla",
+      "name": "publicchat",
+      "width": 360,
+      "theme": "dark",
+      "status": "fail",
+      "errors": [
+        "9 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/chat/kaapi-kudla",
+        "actual": "/chat/kaapi-kudla",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 16,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Open workspace",
+            "width": 119,
+            "height": 24
+          },
+          {
+            "tag": "select",
+            "text": "Anu Thomas · PuneAsha Menon · BengaluruHarish Gowda · HyderabadIrfan Shaikh · Pu",
+            "width": 328,
+            "height": 43
+          },
+          {
+            "tag": "select",
+            "text": "Englishहिन्दी · Hindiಕನ್ನಡ · Kannada",
+            "width": 328,
+            "height": 43
+          },
+          {
+            "tag": "button",
+            "text": "Where is my order?",
+            "width": 169,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Return or exchange",
+            "width": 169,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Ask a product question",
+            "width": 191,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Talk to a person",
+            "width": 147,
+            "height": 42
+          },
+          {
+            "tag": "a",
+            "text": "Made with Uttara",
+            "width": 94,
+            "height": 24
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "publicchat-360-dark.png"
+    },
+    {
+      "route": "/app",
+      "name": "app",
+      "width": 360,
+      "theme": "dark",
+      "status": "fail",
+      "errors": [
+        "8 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/app",
+        "actual": "/app",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 29,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "Reset any time",
+            "width": 83,
+            "height": 14
+          },
+          {
+            "tag": "a",
+            "text": "Open inbox",
+            "width": 86,
+            "height": 25
+          },
+          {
+            "tag": "a",
+            "text": "AMAsha Menon",
+            "width": 132,
+            "height": 34
+          },
+          {
+            "tag": "a",
+            "text": "NKNaveen Kumar",
+            "width": 132,
+            "height": 34
+          },
+          {
+            "tag": "a",
+            "text": "SRSahana Rao",
+            "width": 132,
+            "height": 34
+          },
+          {
+            "tag": "a",
+            "text": "ISIrfan Shaikh",
+            "width": 132,
+            "height": 34
+          },
+          {
+            "tag": "a",
+            "text": "View intent analytics",
+            "width": 16,
+            "height": 16
+          },
+          {
+            "tag": "a",
+            "text": "View activity log",
+            "width": 116,
+            "height": 24
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "app-360-dark.png"
+    },
+    {
+      "route": "/admin",
+      "name": "admin",
+      "width": 360,
+      "theme": "dark",
+      "status": "pass",
+      "errors": [],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/admin",
+        "actual": "/admin",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 12,
+        "violations": []
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "admin-360-dark.png"
+    },
+    {
+      "route": "/branding-audit-missing-route",
+      "name": "404",
+      "width": 360,
+      "theme": "dark",
+      "status": "fail",
+      "errors": [
+        "3 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/branding-audit-missing-route",
+        "actual": "/branding-audit-missing-route",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 7,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 18
+          },
+          {
+            "tag": "a",
+            "text": "Terms",
+            "width": 35,
+            "height": 44
+          },
+          {
+            "tag": "a",
+            "text": "Home",
+            "width": 36,
+            "height": 44
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "404-360-dark.png"
+    },
+    {
+      "route": "/",
+      "name": "landing",
+      "width": 1440,
+      "theme": "light",
+      "status": "fail",
+      "errors": [
+        "10 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/",
+        "actual": "/",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 44,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Pricing",
+            "width": 41,
+            "height": 44
+          },
+          {
+            "tag": "a",
+            "text": "Log in",
+            "width": 36,
+            "height": 44
+          },
+          {
+            "tag": "a",
+            "text": "Start free",
+            "width": 91,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "See the product proof",
+            "width": 156,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "Start free",
+            "width": 353,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "Start free",
+            "width": 353,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "Start free",
+            "width": 353,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 97,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Terms",
+            "width": 35,
+            "height": 44
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 3,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "landing-1440-light.png"
+    },
+    {
+      "route": "/login",
+      "name": "login",
+      "width": 1440,
+      "theme": "light",
+      "status": "fail",
+      "errors": [
+        "12 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/login",
+        "actual": "/login",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 17,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Create an account",
+            "width": 125,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "Forgot password?",
+            "width": 98,
+            "height": 24
+          },
+          {
+            "tag": "button",
+            "text": "Owner",
+            "width": 62,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Support lead",
+            "width": 96,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Agent",
+            "width": 60,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Analyst",
+            "width": 67,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Fashion brand",
+            "width": 103,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "GlowLeaf",
+            "width": 77,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Platform admin",
+            "width": 108,
+            "height": 42
+          },
+          {
+            "tag": "a",
+            "text": "Privacy",
+            "width": 38,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "Terms",
+            "width": 33,
+            "height": 24
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "login-1440-light.png"
+    },
+    {
+      "route": "/privacy",
+      "name": "privacy",
+      "width": 1440,
+      "theme": "light",
+      "status": "fail",
+      "errors": [
+        "3 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/privacy",
+        "actual": "/privacy",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 5,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 18
+          },
+          {
+            "tag": "a",
+            "text": "Terms",
+            "width": 35,
+            "height": 44
+          },
+          {
+            "tag": "a",
+            "text": "Home",
+            "width": 36,
+            "height": 44
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "privacy-1440-light.png"
+    },
+    {
+      "route": "/chat/kaapi-kudla",
+      "name": "publicchat",
+      "width": 1440,
+      "theme": "light",
+      "status": "fail",
+      "errors": [
+        "12 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/chat/kaapi-kudla",
+        "actual": "/chat/kaapi-kudla",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 17,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Open workspace",
+            "width": 119,
+            "height": 24
+          },
+          {
+            "tag": "select",
+            "text": "Anu Thomas · PuneAsha Menon · BengaluruHarish Gowda · HyderabadIrfan Shaikh · Pu",
+            "width": 415,
+            "height": 43
+          },
+          {
+            "tag": "select",
+            "text": "Englishहिन्दी · Hindiಕನ್ನಡ · Kannada",
+            "width": 415,
+            "height": 43
+          },
+          {
+            "tag": "a",
+            "text": "How we protect customer details",
+            "width": 216,
+            "height": 24
+          },
+          {
+            "tag": "button",
+            "text": "Start a new chat",
+            "width": 36,
+            "height": 36
+          },
+          {
+            "tag": "button",
+            "text": "Download transcript",
+            "width": 36,
+            "height": 36
+          },
+          {
+            "tag": "button",
+            "text": "Where is my order?",
+            "width": 169,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Return or exchange",
+            "width": 169,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Ask a product question",
+            "width": 191,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Talk to a person",
+            "width": 147,
+            "height": 42
+          },
+          {
+            "tag": "a",
+            "text": "Made with Uttara",
+            "width": 94,
+            "height": 24
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "publicchat-1440-light.png"
+    },
+    {
+      "route": "/app",
+      "name": "app",
+      "width": 1440,
+      "theme": "light",
+      "status": "fail",
+      "errors": [
+        "12 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/app",
+        "actual": "/app",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 39,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Dashboard",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Inbox6",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Live board",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Orders",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Returns",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Customers",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Knowledge",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "AI agent",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Automations",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Analytics",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Usage",
+            "width": 191,
+            "height": 40
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "app-1440-light.png"
+    },
+    {
+      "route": "/admin",
+      "name": "admin",
+      "width": 1440,
+      "theme": "light",
+      "status": "fail",
+      "errors": [
+        "7 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/admin",
+        "actual": "/admin",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 12,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Overview",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Organizations",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Users",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "System",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "button",
+            "text": "Log out",
+            "width": 36,
+            "height": 36
+          },
+          {
+            "tag": "button",
+            "text": "Switch to dark theme",
+            "width": 36,
+            "height": 36
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "admin-1440-light.png"
+    },
+    {
+      "route": "/branding-audit-missing-route",
+      "name": "404",
+      "width": 1440,
+      "theme": "light",
+      "status": "fail",
+      "errors": [
+        "3 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/branding-audit-missing-route",
+        "actual": "/branding-audit-missing-route",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 7,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 18
+          },
+          {
+            "tag": "a",
+            "text": "Terms",
+            "width": 35,
+            "height": 44
+          },
+          {
+            "tag": "a",
+            "text": "Home",
+            "width": 36,
+            "height": 44
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "404-1440-light.png"
+    },
+    {
+      "route": "/",
+      "name": "landing",
+      "width": 1440,
+      "theme": "dark",
+      "status": "fail",
+      "errors": [
+        "10 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/",
+        "actual": "/",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 44,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Pricing",
+            "width": 41,
+            "height": 44
+          },
+          {
+            "tag": "a",
+            "text": "Log in",
+            "width": 36,
+            "height": 44
+          },
+          {
+            "tag": "a",
+            "text": "Start free",
+            "width": 91,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "See the product proof",
+            "width": 156,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "Start free",
+            "width": 353,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "Start free",
+            "width": 353,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "Start free",
+            "width": 353,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 97,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Terms",
+            "width": 35,
+            "height": 44
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 3,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "landing-1440-dark.png"
+    },
+    {
+      "route": "/login",
+      "name": "login",
+      "width": 1440,
+      "theme": "dark",
+      "status": "fail",
+      "errors": [
+        "12 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/login",
+        "actual": "/login",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 17,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Create an account",
+            "width": 125,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "Forgot password?",
+            "width": 98,
+            "height": 24
+          },
+          {
+            "tag": "button",
+            "text": "Owner",
+            "width": 62,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Support lead",
+            "width": 96,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Agent",
+            "width": 60,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Analyst",
+            "width": 67,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Fashion brand",
+            "width": 103,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "GlowLeaf",
+            "width": 77,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Platform admin",
+            "width": 108,
+            "height": 42
+          },
+          {
+            "tag": "a",
+            "text": "Privacy",
+            "width": 38,
+            "height": 24
+          },
+          {
+            "tag": "a",
+            "text": "Terms",
+            "width": 33,
+            "height": 24
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "login-1440-dark.png"
+    },
+    {
+      "route": "/privacy",
+      "name": "privacy",
+      "width": 1440,
+      "theme": "dark",
+      "status": "fail",
+      "errors": [
+        "3 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/privacy",
+        "actual": "/privacy",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 5,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 18
+          },
+          {
+            "tag": "a",
+            "text": "Terms",
+            "width": 35,
+            "height": 44
+          },
+          {
+            "tag": "a",
+            "text": "Home",
+            "width": 36,
+            "height": 44
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "privacy-1440-dark.png"
+    },
+    {
+      "route": "/chat/kaapi-kudla",
+      "name": "publicchat",
+      "width": 1440,
+      "theme": "dark",
+      "status": "fail",
+      "errors": [
+        "12 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/chat/kaapi-kudla",
+        "actual": "/chat/kaapi-kudla",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 17,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Open workspace",
+            "width": 119,
+            "height": 24
+          },
+          {
+            "tag": "select",
+            "text": "Anu Thomas · PuneAsha Menon · BengaluruHarish Gowda · HyderabadIrfan Shaikh · Pu",
+            "width": 415,
+            "height": 43
+          },
+          {
+            "tag": "select",
+            "text": "Englishहिन्दी · Hindiಕನ್ನಡ · Kannada",
+            "width": 415,
+            "height": 43
+          },
+          {
+            "tag": "a",
+            "text": "How we protect customer details",
+            "width": 216,
+            "height": 24
+          },
+          {
+            "tag": "button",
+            "text": "Start a new chat",
+            "width": 36,
+            "height": 36
+          },
+          {
+            "tag": "button",
+            "text": "Download transcript",
+            "width": 36,
+            "height": 36
+          },
+          {
+            "tag": "button",
+            "text": "Where is my order?",
+            "width": 169,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Return or exchange",
+            "width": 169,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Ask a product question",
+            "width": 191,
+            "height": 42
+          },
+          {
+            "tag": "button",
+            "text": "Talk to a person",
+            "width": 147,
+            "height": 42
+          },
+          {
+            "tag": "a",
+            "text": "Made with Uttara",
+            "width": 94,
+            "height": 24
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "publicchat-1440-dark.png"
+    },
+    {
+      "route": "/app",
+      "name": "app",
+      "width": 1440,
+      "theme": "dark",
+      "status": "fail",
+      "errors": [
+        "12 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/app",
+        "actual": "/app",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 39,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Dashboard",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Inbox6",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Live board",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Orders",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Returns",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Customers",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Knowledge",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "AI agent",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Automations",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Analytics",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Usage",
+            "width": 191,
+            "height": 40
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "app-1440-dark.png"
+    },
+    {
+      "route": "/admin",
+      "name": "admin",
+      "width": 1440,
+      "theme": "dark",
+      "status": "fail",
+      "errors": [
+        "7 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/admin",
+        "actual": "/admin",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 12,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 32
+          },
+          {
+            "tag": "a",
+            "text": "Overview",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Organizations",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "Users",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "a",
+            "text": "System",
+            "width": 191,
+            "height": 40
+          },
+          {
+            "tag": "button",
+            "text": "Log out",
+            "width": 36,
+            "height": 36
+          },
+          {
+            "tag": "button",
+            "text": "Switch to light theme",
+            "width": 36,
+            "height": 36
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "admin-1440-dark.png"
+    },
+    {
+      "route": "/branding-audit-missing-route",
+      "name": "404",
+      "width": 1440,
+      "theme": "dark",
+      "status": "fail",
+      "errors": [
+        "3 interactive touch target(s) are below 44px."
+      ],
+      "footer": {
+        "present": true,
+        "linkCount": 1,
+        "href": "https://www.mydesignnexus.in/",
+        "target": "_blank",
+        "text": "Designed and developed by https://www.mydesignnexus.in/",
+        "normalFlow": true,
+        "touchSafe": true
+      },
+      "url": {
+        "expected": "/branding-audit-missing-route",
+        "actual": "/branding-audit-missing-route",
+        "normalFlow": true
+      },
+      "overflow": false,
+      "touchTargets": {
+        "checked": 7,
+        "violations": [
+          {
+            "tag": "a",
+            "text": "uttara.",
+            "width": 119,
+            "height": 18
+          },
+          {
+            "tag": "a",
+            "text": "Terms",
+            "width": 35,
+            "height": 44
+          },
+          {
+            "tag": "a",
+            "text": "Home",
+            "width": 36,
+            "height": 44
+          }
+        ]
+      },
+      "navClearance": {
+        "checked": 0,
+        "violations": []
+      },
+      "axe": [],
+      "brandingStatus": "pass",
+      "screenshot": "404-1440-dark.png"
+    }
+  ],
+  "summary": {
+    "cases": 28,
+    "brandingFailures": 0,
+    "failures": 26,
+    "overflowCases": 0,
+    "axeCases": 0,
+    "touchTargetCases": 26,
+    "navClearanceCases": 0
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "directForbiddenDependencies": [],
+  "forbiddenSourceImports": [],
+  "databaseDriver": "mysql2 / managed MySQL",
+  "note": "Optional peer dependency names in the lockfile are not configured providers."
+}

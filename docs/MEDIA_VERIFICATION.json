@@ -1,0 +1,93 @@
+{
+  "files": [
+    {
+      "file": "client/public/product-review.mp4",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "start_time": "0.000000",
+          "duration": "242.440000"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "start_time": "0.000000",
+          "duration": "242.440000"
+        }
+      ],
+      "duration": 242.44,
+      "bytes": 7014508,
+      "audioCorrelation": 0.999878,
+      "decodedAudioLengthDifferenceSeconds": 0.0347
+    },
+    {
+      "file": "docs/delivery/product-review-short.mp4",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "start_time": "0.000000",
+          "duration": "43.040000"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "start_time": "0.000000",
+          "duration": "43.008000"
+        }
+      ],
+      "duration": 43.04,
+      "bytes": 1127748,
+      "audioCorrelation": 0.999949,
+      "decodedAudioLengthDifferenceSeconds": 0.0
+    },
+    {
+      "file": "docs/delivery/landing-scroll.webm",
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "codec_type": "video",
+          "width": 1440,
+          "height": 900,
+          "start_time": "0.000000"
+        },
+        {
+          "codec_name": "opus",
+          "codec_type": "audio",
+          "start_time": "-0.007000"
+        }
+      ],
+      "duration": 14.048,
+      "bytes": 774953,
+      "audioCorrelation": 0.999824,
+      "decodedAudioLengthDifferenceSeconds": 0.0
+    },
+    {
+      "file": "docs/delivery/live-resolution.webm",
+      "streams": [
+        {
+          "codec_name": "vp9",
+          "codec_type": "video",
+          "width": 1440,
+          "height": 900,
+          "start_time": "0.000000"
+        },
+        {
+          "codec_name": "opus",
+          "codec_type": "audio",
+          "start_time": "-0.007000"
+        }
+      ],
+      "duration": 10.568,
+      "bytes": 567337,
+      "audioCorrelation": 0.999824,
+      "decodedAudioLengthDifferenceSeconds": 0.0
+    }
+  ],
+  "method": "Decoded final narration compared sample-for-sample with canonical source at16kHz mono. Correlation above0.96 and decoded duration delta below0.1s required. Stream codecs and audio presence inspected."
+}

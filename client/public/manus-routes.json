@@ -1,0 +1,160 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "title": "Home"
+    },
+    {
+      "path": "/login",
+      "title": "Login"
+    },
+    {
+      "path": "/signup",
+      "title": "Signup"
+    },
+    {
+      "path": "/forgot-password",
+      "title": "Forgot Password"
+    },
+    {
+      "path": "/reset-password/:token",
+      "title": ":Token"
+    },
+    {
+      "path": "/invite/:token",
+      "title": ":Token"
+    },
+    {
+      "path": "/chat/:brandSlug",
+      "title": ":Brandslug"
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy"
+    },
+    {
+      "path": "/terms",
+      "title": "Terms"
+    },
+    {
+      "path": "/app",
+      "title": "App"
+    },
+    {
+      "path": "/app/onboarding",
+      "title": "Onboarding"
+    },
+    {
+      "path": "/app/inbox",
+      "title": "Inbox"
+    },
+    {
+      "path": "/app/inbox/:conversationId",
+      "title": ":Conversationid"
+    },
+    {
+      "path": "/app/live",
+      "title": "Live"
+    },
+    {
+      "path": "/app/orders",
+      "title": "Orders"
+    },
+    {
+      "path": "/app/orders/:id",
+      "title": ":Id"
+    },
+    {
+      "path": "/app/returns",
+      "title": "Returns"
+    },
+    {
+      "path": "/app/customers",
+      "title": "Customers"
+    },
+    {
+      "path": "/app/customers/:id",
+      "title": ":Id"
+    },
+    {
+      "path": "/app/knowledge",
+      "title": "Knowledge"
+    },
+    {
+      "path": "/app/agent",
+      "title": "Agent"
+    },
+    {
+      "path": "/app/automations",
+      "title": "Automations"
+    },
+    {
+      "path": "/app/automations/:id",
+      "title": ":Id"
+    },
+    {
+      "path": "/app/analytics",
+      "title": "Analytics"
+    },
+    {
+      "path": "/app/usage",
+      "title": "Usage"
+    },
+    {
+      "path": "/app/activity",
+      "title": "Activity"
+    },
+    {
+      "path": "/app/design-system",
+      "title": "Design System"
+    },
+    {
+      "path": "/app/settings",
+      "title": "Settings"
+    },
+    {
+      "path": "/app/settings/brand",
+      "title": "Brand"
+    },
+    {
+      "path": "/app/settings/connections",
+      "title": "Connections"
+    },
+    {
+      "path": "/app/settings/business-hours",
+      "title": "Business Hours"
+    },
+    {
+      "path": "/app/settings/handoff",
+      "title": "Handoff"
+    },
+    {
+      "path": "/app/settings/team",
+      "title": "Team"
+    },
+    {
+      "path": "/app/settings/account",
+      "title": "Account"
+    },
+    {
+      "path": "/app/settings/data",
+      "title": "Data"
+    },
+    {
+      "path": "/admin",
+      "title": "Admin"
+    },
+    {
+      "path": "/admin/organizations",
+      "title": "Organizations"
+    },
+    {
+      "path": "/admin/users",
+      "title": "Users"
+    },
+    {
+      "path": "/admin/system",
+      "title": "System"
+    }
+  ]
+}

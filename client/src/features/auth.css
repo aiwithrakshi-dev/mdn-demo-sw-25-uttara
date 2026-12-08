@@ -1,0 +1,56 @@
+/* Project attribution: Designed and developed by https://www.mydesignnexus.in/ - mydesignnexus. Third-party licenses and provenance remain unchanged. */
+.auth-page { min-height: 100vh; display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); min-width: 0; background: var(--surface); }
+.auth-left { min-width: 0; padding: var(--s-10) var(--s-14) var(--s-6); display: flex; flex-direction: column; }
+.auth-brand { align-self: flex-start; }
+.auth-form-wrap { width: min(100%,400px); min-width: 0; margin: auto; padding: var(--s-10) 0; }
+.auth-eyebrow { font-size: var(--text-label); color: var(--ink-2); display: flex; gap: var(--s-2); align-items: center; margin-bottom: var(--s-5); }
+.auth-form-wrap h1 { font-size: var(--text-h1); margin-bottom: var(--s-3); }
+.auth-intro { color: var(--ink-2); font-size: var(--text-sm); max-width: 340px; }
+.auth-switch { margin: var(--s-5) 0 var(--s-6); font-size: var(--text-sm); color: var(--ink-2); }
+.auth-switch a { color: var(--primary); display: inline-flex; align-items: center; gap: var(--s-1); font-weight: 600; }
+.auth-form-wrap form { min-width: 0; }
+.auth-form-wrap .field { min-width: 0; margin-bottom: var(--s-5); }
+.auth-form-wrap input { min-height: 48px; min-width: 0; }
+.password-label { display: flex; justify-content: space-between; align-items: center; gap: var(--s-4); min-width: 0; }
+.password-label a { color: var(--primary); font-weight: 400; font-size: var(--text-label); text-align: right; }
+.password-input { position: relative; min-width: 0; }
+.password-input input { padding-right: var(--s-10); }
+.password-input button { position: absolute; top: 0; right: 0; width: 44px; height: 100%; border: 0; background: transparent; color: var(--ink-2); display: flex; justify-content: center; align-items: center; }
+.field-error { color: var(--alert); font-size: var(--text-label); font-weight: 400; overflow-wrap: anywhere; }
+.field-hint { color: var(--ink-2); font-size: var(--text-label); font-weight: 400; overflow-wrap: anywhere; }
+.form-error { color: var(--alert); background: var(--alert-tint); border-radius: var(--r-input); padding: var(--s-3); font-size: var(--text-sm); margin-bottom: var(--s-4); overflow-wrap: anywhere; }
+.auth-submit { width: 100%; min-height: 48px; }
+.demo-accounts { margin-top: var(--s-8); text-align: center; }
+.demo-title { display: flex; align-items: center; gap: var(--s-3); color: var(--ink-2); font-size: var(--text-label); }
+.demo-title span { height: 1px; background: var(--line); flex: 1; }
+.demo-accounts>p { font-size: var(--text-label); color: var(--ink-2); margin: var(--s-3) 0; }
+.demo-chips { display: flex; gap: var(--s-2); flex-wrap: wrap; justify-content: center; min-width: 0; margin-bottom: var(--s-4); }
+.demo-chip { max-width: 100%; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-input); padding: var(--s-2) var(--s-3); font-size: var(--text-label); color: var(--ink-2); white-space: normal; overflow-wrap: anywhere; }
+.demo-chip:hover,.demo-chip.selected { background: var(--ai-tint); border-color: var(--primary); color: var(--primary); }
+.demo-accounts small { color: var(--ink-2); overflow-wrap: anywhere; }
+.demo-accounts .mono { font-size: var(--text-label); }
+.auth-footer { display: flex; gap: var(--s-4); align-items: center; min-width: 0; color: var(--ink-2); font-size: var(--text-label); }
+.auth-footer span { min-width: 0; margin-right: auto; overflow-wrap: anywhere; }
+.auth-right { position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: center; justify-content: center; min-width: 0; padding: var(--s-14) var(--s-8) var(--s-8); background: var(--canvas); border-left: 1px solid var(--line); }
+.auth-right-heading { text-align: center; z-index: 1; min-width: 0; }
+.auth-right-heading h2 { font-size: var(--text-figure); line-height: var(--leading-figure); font-weight: 700; letter-spacing: -1.2px; margin: var(--s-5) 0 var(--s-4); }
+.auth-right-heading h2 span { color: var(--primary); }
+.auth-right-heading p { font-size: var(--text-sm); color: var(--ink-2); }
+.auth-scene { width: 100%; max-width: 500px; height: 380px; position: relative; }
+.auth-scene img { width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; }
+.auth-proof { display: flex; align-items: center; gap: var(--s-3); max-width: 380px; min-width: 0; margin-top: var(--s-4); }
+.auth-proof-icon { width: 40px; height: 40px; background: var(--success-tint); color: var(--resolved); border-radius: var(--r-input); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.auth-proof strong { font-size: var(--text-sm); font-weight: 600; }
+.auth-proof p { font-size: var(--text-label); color: var(--ink-2); line-height: var(--leading-sm); }
+.auth-languages { display: flex; align-items: center; gap: var(--s-4); color: var(--ink-2); font-size: var(--text-label); margin-top: var(--s-8); }
+.auth-languages span { width: 3px; height: 3px; background: var(--ink-2); border-radius: 50%; }
+.auth-success { margin: var(--s-8) 0; }
+.auth-success>span { display: flex; color: var(--resolved); margin-bottom: var(--s-4); }
+.auth-success>p { font-size: var(--text-sm); color: var(--ink-2); margin: var(--s-3) 0 var(--s-6); }
+.demo-reset { background: var(--canvas); border: 1px solid var(--line); padding: var(--s-4); border-radius: var(--r-input); margin: var(--s-6) 0; }
+.demo-reset small { display: block; color: var(--ink-2); margin-bottom: var(--s-2); }
+.demo-reset a { display: flex; align-items: center; gap: var(--s-2); color: var(--primary); overflow-wrap: anywhere; }
+.auth-terms { font-size: var(--text-label); color: var(--ink-2); text-align: center; margin-top: var(--s-4); overflow-wrap: anywhere; }
+.auth-terms a { text-decoration: underline; }
+@media(max-width:1000px) { .auth-left { padding: var(--s-8); } .auth-right { padding-inline: var(--s-6); } .auth-right-heading h2 { font-size: var(--text-h1); line-height: var(--leading-h1); } }
+@media(max-width:700px) { .auth-page { grid-template-columns: 1fr; } .auth-left { padding: var(--s-6) var(--s-6) calc(var(--s-6) + env(safe-area-inset-bottom)); min-height: 100dvh; } .auth-right { display: none; } .auth-form-wrap { padding-block: var(--s-8); } .auth-switch a,.password-label a { min-height: 44px; display: inline-flex; align-items: center; } .auth-footer { align-items: flex-start; flex-wrap: wrap; gap: var(--s-2) var(--s-4); } .auth-footer span { flex-basis: 100%; margin-right: 0; } .demo-chip { min-height: 44px; } .auth-footer a { min-height: 44px; display: flex; align-items: center; } }

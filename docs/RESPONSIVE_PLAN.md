@@ -1,0 +1,5 @@
+# Responsive UI and product-review update — 2026-12-04
+
+Audit the existing landing, legal, auth, chat, workspace, inbox, Live and admin routes at 360, 390, 480, 640, 768, 1024, 1280, 1440 and 1920 CSS pixels, in light and dark themes. Use a deterministic browser matrix for repeated route checks, with real content-ready waits, document overflow and error checks, targeted screenshots and axe checks. Source review focuses on intrinsic flex/grid sizing, pane transitions, wrapping controls, table-contained scrolling, touch targets and safe areas. This is layout validation, not completion of unfinished backend domain features.
+
+Add a product-review section immediately after the landing hero. Use real demo interface footage/images, clear AI-generated narration and captions, native accessible controls, a click-to-load player and a transcript. Do not fabricate a testimonial or depict unfinished commerce automations as working. Keep the site's warm semantic tokens and reduced-motion behavior. Save a checkpoint; publication is a separate step because the current request does not explicitly request republishing.

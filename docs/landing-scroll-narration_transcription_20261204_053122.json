@@ -1,0 +1,22 @@
+{
+  "duration": 14.04,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.26,
+      "end": 2.3,
+      "text": "The landing page introduces Uttara."
+    },
+    {
+      "start": 2.3,
+      "end": 9.16,
+      "text": "Scroll through the ask, answer, rescue, and resolve cards, then inspect the read-only sample live board."
+    },
+    {
+      "start": 9.16,
+      "end": 13.76,
+      "text": "This is a demo presentation, not the complete production scroll story"
+    }
+  ],
+  "full_text": "The landing page introduces Uttara. Scroll through the ask, answer, rescue, and resolve cards, then inspect the read-only sample live board. This is a demo presentation, not the complete production scroll story"
+}

@@ -1,0 +1,297 @@
+{
+  "duration": 242.44,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.2,
+      "end": 3.72,
+      "text": "Uttara is a support workspace for Indian direct-to-consumer brands."
+    },
+    {
+      "start": 3.72,
+      "end": 7.54,
+      "text": "This application is designed and developed by MyDesignNexus."
+    },
+    {
+      "start": 7.54,
+      "end": 12.34,
+      "text": "This guide follows the real demo screens using sample data and AI narration."
+    },
+    {
+      "start": 12.34,
+      "end": 16.059,
+      "text": "Sign in with a demo account or create a brand workspace."
+    },
+    {
+      "start": 16.059,
+      "end": 18.86,
+      "text": "Password recovery and invitation routes are available."
+    },
+    {
+      "start": 18.86,
+      "end": 25.64,
+      "text": "Owners, support leads, agents, analysts, and platform administrators have different access permissions."
+    },
+    {
+      "start": 25.64,
+      "end": 32.78,
+      "text": "Onboarding collects the brand name, simulated store and courier, returns policy, agent tone, and languages."
+    },
+    {
+      "start": 32.78,
+      "end": 36.76,
+      "text": "These are demo connections, not live integrations that send customer messages."
+    },
+    {
+      "start": 36.76,
+      "end": 43.72,
+      "text": "The dashboard shows workspace conversation totals, AI and human handling, current lanes, and recent activity."
+    },
+    {
+      "start": 43.72,
+      "end": 48.18,
+      "text": "Change the reporting period, switch the chart to a table, or export the report."
+    },
+    {
+      "start": 48.18,
+      "end": 52.96,
+      "text": "The inbox brings conversation history, order context, and replies together."
+    },
+    {
+      "start": 52.96,
+      "end": 57.42,
+      "text": "This verified customer receives an order update in Kannada from stored order facts."
+    },
+    {
+      "start": 57.42,
+      "end": 61.26,
+      "text": "Reply, add an internal note, or take over from AI."
+    },
+    {
+      "start": 61.26,
+      "end": 68.22,
+      "text": "The live board groups conversations into AI handling, waiting for the customer, needs human, and resolved."
+    },
+    {
+      "start": 68.22,
+      "end": 70.76,
+      "text": "Filter channels and open the conversation."
+    },
+    {
+      "start": 70.76,
+      "end": 75.48,
+      "text": "Manual resolution is human work, not proof of an AI-only billable outcome."
+    },
+    {
+      "start": 75.48,
+      "end": 78.76,
+      "text": "Orders provides a searchable ledger of sample orders."
+    },
+    {
+      "start": 78.76,
+      "end": 84.14,
+      "text": "Open a record to inspect items, payment mode, delivery status, and shipment scans."
+    },
+    {
+      "start": 84.14,
+      "end": 86.92,
+      "text": "The simulated data is separate from real commerce providers."
+    },
+    {
+      "start": 86.92,
+      "end": 90.74,
+      "text": "Returns lists the workspace's return and exchange records."
+    },
+    {
+      "start": 90.74,
+      "end": 94.58,
+      "text": "It is an operational view, not a promise that every return journey is automated."
+    },
+    {
+      "start": 94.58,
+      "end": 97.54,
+      "text": "Real refunds and payment execution are not part of this demo."
+    },
+    {
+      "start": 97.54,
+      "end": 101.44,
+      "text": "Customers keeps customer profiles and linked orders in one place."
+    },
+    {
+      "start": 101.44,
+      "end": 103.64,
+      "text": "Open a profile to inspect its history."
+    },
+    {
+      "start": 103.64,
+      "end": 109.28,
+      "text": "Access is tenant-scoped, and unverified public visitors must not receive private order details."
+    },
+    {
+      "start": 109.28,
+      "end": 113.14,
+      "text": "Knowledge stores the brand's published policies and answer sources."
+    },
+    {
+      "start": 113.14,
+      "end": 118.02,
+      "text": "Edit and publish an article so the agent can ground supported answers in saved content."
+    },
+    {
+      "start": 118.02,
+      "end": 121.22,
+      "text": "Translation history and suggestions are not fully implemented."
+    },
+    {
+      "start": 121.22,
+      "end": 124.4,
+      "text": "The AI agent page holds skills and guardrails."
+    },
+    {
+      "start": 124.4,
+      "end": 128.16,
+      "text": "Configure supported reply behavior and use the simulator to test it."
+    },
+    {
+      "start": 128.16,
+      "end": 132.36,
+      "text": "The working order status path supports English, Hindi, and Kannada."
+    },
+    {
+      "start": 132.36,
+      "end": 134.74,
+      "text": "Not every commerce intent is complete."
+    },
+    {
+      "start": 134.74,
+      "end": 138.94,
+      "text": "The chat simulator lets you choose a language and try a customer question."
+    },
+    {
+      "start": 138.94,
+      "end": 141.24,
+      "text": "Order details require verification."
+    },
+    {
+      "start": 141.24,
+      "end": 143.6,
+      "text": "It is a safe test environment."
+    },
+    {
+      "start": 143.6,
+      "end": 146.62,
+      "text": "No real WhatsApp, Instagram, or courier messages are sent."
+    },
+    {
+      "start": 146.62,
+      "end": 150.16,
+      "text": "Automations shows saved templates and configuration."
+    },
+    {
+      "start": 150.16,
+      "end": 156.64,
+      "text": "Full event-driven COD, delivery rescue, cart recovery, quiet hour, and opt-out workflows remain unfinished."
+    },
+    {
+      "start": 156.64,
+      "end": 161.36,
+      "text": "A configured template should not be mistaken for an operating production automation."
+    },
+    {
+      "start": 161.36,
+      "end": 167.04,
+      "text": "Analytics presents conversation volume, lanes, daily detail, and top intents."
+    },
+    {
+      "start": 167.04,
+      "end": 169.8,
+      "text": "Change the period and inspect the table as well as the charts."
+    },
+    {
+      "start": 169.8,
+      "end": 174.38,
+      "text": "These views describe the current sample workspace, not promised business results."
+    },
+    {
+      "start": 174.38,
+      "end": 178.58,
+      "text": "Usage explains counted resolutions, their reasons, and disputes."
+    },
+    {
+      "start": 178.58,
+      "end": 183.34,
+      "text": "The display rate is six rupees per eligible resolution, and the amount is an estimate only."
+    },
+    {
+      "start": 183.34,
+      "end": 184.46,
+      "text": "Nothing is charged."
+    },
+    {
+      "start": 184.46,
+      "end": 188.88,
+      "text": "Human assistance and unsuccessful answers must not become AI-only charges."
+    },
+    {
+      "start": 188.88,
+      "end": 191.68,
+      "text": "Activity records workspace events for review."
+    },
+    {
+      "start": 191.68,
+      "end": 196.44,
+      "text": "Use it to follow changes in support actions alongside the conversation history and resolution reasons."
+    },
+    {
+      "start": 196.44,
+      "end": 200.94,
+      "text": "Settings contains brand, connections, team, account, and data controls."
+    },
+    {
+      "start": 200.94,
+      "end": 202.58,
+      "text": "The connections are simulated."
+    },
+    {
+      "start": 202.58,
+      "end": 209.88,
+      "text": "Business hours and handoff settings routes currently use a general settings fallback rather than their complete dedicated production interfaces."
+    },
+    {
+      "start": 209.88,
+      "end": 214.46,
+      "text": "The design system documents the warm colors, typography, and shared controls."
+    },
+    {
+      "start": 214.46,
+      "end": 219.9,
+      "text": "Layouts adapt across phone, tablet, and desktop widths with dark mode and reduced motion behavior."
+    },
+    {
+      "start": 219.9,
+      "end": 225.22,
+      "text": "Platform administrators have a separate overview of organizations, users, and system status."
+    },
+    {
+      "start": 225.22,
+      "end": 228.54,
+      "text": "Ordinary brand users cannot access this operational console."
+    },
+    {
+      "start": 228.54,
+      "end": 232.92,
+      "text": "This is a functional demo, not a completed production commerce platform."
+    },
+    {
+      "start": 232.92,
+      "end": 236.56,
+      "text": "Explore the working screens and the documented limitations."
+    },
+    {
+      "start": 236.56,
+      "end": 242.18,
+      "text": "Designed and developed by MyDesignNexus at mydesignnexus.in."
+    }
+  ],
+  "full_text": "Uttara is a support workspace for Indian direct-to-consumer brands. This application is designed and developed by MyDesignNexus. This guide follows the real demo screens using sample data and AI narration. Sign in with a demo account or create a brand workspace. Password recovery and invitation routes are available. Owners, support leads, agents, analysts, and platform administrators have different access permissions. Onboarding collects the brand name, simulated store and courier, returns policy, agent tone, and languages. These are demo connections, not live integrations that send customer messages. The dashboard shows workspace conversation totals, AI and human handling, current lanes, and recent activity. Change the reporting period, switch the chart to a table, or export the report. The inbox brings conversation history, order context, and replies together. This verified customer receives an order update in Kannada from stored order facts. Reply, add an internal note, or take over from AI. The live board groups conversations into AI handling, waiting for the customer, needs human, and resolved. Filter channels and open the conversation. Manual resolution is human work, not proof of an AI-only billable outcome. Orders provides a searchable ledger of sample orders. Open a record to inspect items, payment mode, delivery status, and shipment scans. The simulated data is separate from real commerce providers. Returns lists the workspace's return and exchange records. It is an operational view, not a promise that every return journey is automated. Real refunds and payment execution are not part of this demo. Customers keeps customer profiles and linked orders in one place. Open a profile to inspect its history. Access is tenant-scoped, and unverified public visitors must not receive private order details. Knowledge stores the brand's published policies and answer sources. Edit and publish an article so the agent can ground supported answers in saved content. Translation history and suggestions are not fully implemented. The AI agent page holds skills and guardrails. Configure supported reply behavior and use the simulator to test it. The working order status path supports English, Hindi, and Kannada. Not every commerce intent is complete. The chat simulator lets you choose a language and try a customer question. Order details require verification. It is a safe test environment. No real WhatsApp, Instagram, or courier messages are sent. Automations shows saved templates and configuration. Full event-driven COD, delivery rescue, cart recovery, quiet hour, and opt-out workflows remain unfinished. A configured template should not be mistaken for an operating production automation. Analytics presents conversation volume, lanes, daily detail, and top intents. Change the period and inspect the table as well as the charts. These views describe the current sample workspace, not promised business results. Usage explains counted resolutions, their reasons, and disputes. The display rate is six rupees per eligible resolution, and the amount is an estimate only. Nothing is charged. Human assistance and unsuccessful answers must not become AI-only charges. Activity records workspace events for review. Use it to follow changes in support actions alongside the conversation history and resolution reasons. Settings contains brand, connections, team, account, and data controls. The connections are simulated. Business hours and handoff settings routes currently use a general settings fallback rather than their complete dedicated production interfaces. The design system documents the warm colors, typography, and shared controls. Layouts adapt across phone, tablet, and desktop widths with dark mode and reduced motion behavior. Platform administrators have a separate overview of organizations, users, and system status. Ordinary brand users cannot access this operational console. This is a functional demo, not a completed production commerce platform. Explore the working screens and the documented limitations. Designed and developed by MyDesignNexus at mydesignnexus.in."
+}

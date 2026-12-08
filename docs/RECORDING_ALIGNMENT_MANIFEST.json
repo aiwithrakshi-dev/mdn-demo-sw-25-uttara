@@ -1,0 +1,108 @@
+{
+  "credit": "Designed and developed by https://www.mydesignnexus.in/",
+  "watermark": "mydesignnexus",
+  "method": "Real recorded pixels only. Loading removed; start/result frames held. No UI action simulated and no database write repeated. Cumulative 25fps boundaries avoid drift.",
+  "recordings": {
+    "live-resolution": {
+      "duration": 10.56,
+      "resolution": "1440x900",
+      "codecs": "VP9/Opus",
+      "shots": [
+        {
+          "start": 0,
+          "end": 2.88,
+          "sourceStart": 4.8,
+          "still": true,
+          "meaning": "Loaded four-lane board while status grouping is explained"
+        },
+        {
+          "start": 2.88,
+          "end": 6.26,
+          "sourceStart": 4.8,
+          "sourceEnd": 8.12,
+          "meaning": "Original uninterrupted human Resolve click, card change and confirmation toast"
+        },
+        {
+          "start": 6.26,
+          "end": 10.56,
+          "sourceStart": 8.0,
+          "still": true,
+          "meaning": "Actual completed result held while human/non-billable distinction is explained"
+        }
+      ],
+      "narration": "docs/live-resolution-narration.wav",
+      "captionSegments": [
+        {
+          "start": 0.3,
+          "end": 2.88,
+          "text": "The live board groups conversations by status."
+        },
+        {
+          "start": 2.88,
+          "end": 6.26,
+          "text": "Here, a team member marks a conversation resolved."
+        },
+        {
+          "start": 6.26,
+          "end": 10.3,
+          "text": "That is human handling, not an AI-only billable resolution."
+        }
+      ],
+      "withinSentenceVisualCut": "Every cut follows measured sentence boundaries; actual action runs at original speed."
+    },
+    "landing-scroll": {
+      "duration": 14.04,
+      "resolution": "1440x900",
+      "codecs": "VP9/Opus",
+      "shots": [
+        {
+          "start": 0,
+          "end": 2.3,
+          "sourceStart": 1,
+          "still": true,
+          "meaning": "Actual loaded hero while Uttara is introduced"
+        },
+        {
+          "start": 2.3,
+          "end": 6.3,
+          "sourceStart": 3,
+          "sourceEnd": 5,
+          "meaning": "Original scroll into Ask, Answer, Rescue, Resolve cards, final frame held for reading"
+        },
+        {
+          "start": 6.3,
+          "end": 9.16,
+          "sourceStart": 7,
+          "sourceEnd": 8,
+          "meaning": "Original read-only sample Live board, final frame held for inspection"
+        },
+        {
+          "start": 9.16,
+          "end": 14.04,
+          "sourceStart": 11,
+          "sourceEnd": 12.3,
+          "meaning": "Return to actual hero while limits of the demo presentation are stated"
+        }
+      ],
+      "narration": "docs/landing-scroll-narration.wav",
+      "captionSegments": [
+        {
+          "start": 0.26,
+          "end": 2.3,
+          "text": "The landing page introduces Uttara."
+        },
+        {
+          "start": 2.3,
+          "end": 9.16,
+          "text": "Scroll through the ask, answer, rescue, and resolve cards, then inspect the read-only sample live board."
+        },
+        {
+          "start": 9.16,
+          "end": 13.76,
+          "text": "This is a demo presentation, not the complete production scroll story"
+        }
+      ],
+      "withinSentenceVisualCut": "Landing cards-to-board cut at 6.30s is an editorial word-level estimate inside measured 2.30\u20139.16s sentence; source path and spoken feature order are preserved."
+    }
+  }
+}

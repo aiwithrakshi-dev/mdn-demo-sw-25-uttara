@@ -1,0 +1,25 @@
+/* Project attribution: Designed and developed by https://www.mydesignnexus.in/ - mydesignnexus. Third-party licenses and provenance remain unchanged. */
+:root {
+  --canvas: #FAF8F5; --surface: #FFFFFF; --surface-2: #F2EFEA; --line: #E4DFD7;
+  --ink: #141518; --ink-2: #5D6169; --primary: #B4235A; --on-primary: #FFFFFF;
+  --ai-tint: #FBEAF0; --human: #2B4C7E; --resolved: #177245; --waiting: #A15C07; --alert: #B42318;
+  --success-tint: #EDF5EF; --warning-tint: #FBF2E4; --alert-tint: #FCEEEB; --human-tint: #EEF2F8;
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 20px; --s-6: 24px; --s-8: 32px; --s-10: 40px; --s-14: 56px; --s-20: 80px;
+  --r-input: 8px; --r-card: 14px; --r-bubble: 20px; --r-dialog: 24px;
+  --font-ui: 'Figtree', 'Noto Sans Kannada', 'Noto Sans Devanagari', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --text-display: clamp(40px, 4.3vw, 56px); --leading-display: 1.07;
+  --text-h1: 28px; --leading-h1: 34px; --text-h2: 21px; --leading-h2: 28px; --text-h3: 17px; --leading-h3: 24px;
+  --text-chat: 16px; --leading-chat: 24px; --text-body: 15px; --leading-body: 24px; --text-sm: 13px; --leading-sm: 20px;
+  --text-label: 12px; --leading-label: 16px; --text-figure: 40px; --leading-figure: 44px;
+  --shadow-1: 0 2px 3px -1px rgba(0,0,0,.1), 0 1px 0 rgba(25,28,33,.02), 0 0 0 1px rgba(25,28,33,.08);
+  --shadow-2: 0 0 0 1px rgba(0,0,0,.06),0 1px 1px -.5px rgba(0,0,0,.06),0 3px 3px -1.5px rgba(0,0,0,.06),0 6px 6px -3px rgba(0,0,0,.06),0 12px 12px -6px rgba(0,0,0,.06),0 24px 24px -12px rgba(0,0,0,.06);
+  --shadow-lift: 0 2.8px 2.2px rgba(0,0,0,.034),0 6.7px 5.3px rgba(0,0,0,.048),0 12.5px 10px rgba(0,0,0,.06),0 22.3px 17.9px rgba(0,0,0,.072),0 41.8px 33.4px rgba(0,0,0,.086);
+  --sidebar-width: 224px; --topbar-height: 72px; --inbox-list: 320px; --inbox-context: 300px; --reading-max: 720px;
+  --background: var(--canvas); --foreground: var(--ink); --card: var(--surface); --card-foreground: var(--ink); --popover: var(--surface); --popover-foreground: var(--ink); --primary-foreground: var(--on-primary); --secondary: var(--surface-2); --secondary-foreground: var(--ink); --muted: var(--surface-2); --muted-foreground: var(--ink-2); --accent: var(--ai-tint); --accent-foreground: var(--primary); --destructive: var(--alert); --destructive-foreground: var(--on-primary); --border: var(--line); --input: var(--line); --ring: var(--primary); --radius: var(--r-input);
+}
+.dark {
+  --canvas: #101114; --surface: #17191D; --surface-2: #1E2126; --line: #2B2F36; --ink: #EDEEF0; --ink-2: #A6ABB4;
+  --primary: #F27BA6; --on-primary: #2A0716; --ai-tint: #2A1620; --human: #93B4E6; --resolved: #5CC98F; --waiting: #F0B35A; --alert: #F07A6E;
+  --success-tint: #15281D; --warning-tint: #2B2215; --alert-tint: #2D1B19; --human-tint: #1B2432;
+}

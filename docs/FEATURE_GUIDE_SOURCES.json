@@ -1,0 +1,124 @@
+{
+  "createdAt": "2026-12-04T05:29:53.179Z",
+  "sources": [
+    {
+      "id": "landing",
+      "route": "/",
+      "path": "docs/feature-guide-screens/landing.png"
+    },
+    {
+      "id": "login",
+      "route": "/login",
+      "path": "docs/feature-guide-screens/login.png"
+    },
+    {
+      "id": "onboarding",
+      "route": "/app/onboarding",
+      "path": "docs/feature-guide-screens/onboarding.png"
+    },
+    {
+      "id": "dashboard",
+      "route": "/app",
+      "path": "docs/feature-guide-screens/dashboard.png"
+    },
+    {
+      "id": "inbox",
+      "source": "approved existing verified-order screenshot",
+      "path": "docs/feature-guide-screens/inbox.png"
+    },
+    {
+      "id": "live",
+      "route": "/app/live",
+      "path": "docs/feature-guide-screens/live.png"
+    },
+    {
+      "id": "orders",
+      "route": "/app/orders",
+      "path": "docs/feature-guide-screens/orders.png"
+    },
+    {
+      "id": "returns",
+      "route": "/app/returns",
+      "path": "docs/feature-guide-screens/returns.png"
+    },
+    {
+      "id": "customers",
+      "route": "/app/customers",
+      "path": "docs/feature-guide-screens/customers.png"
+    },
+    {
+      "id": "knowledge",
+      "route": "/app/knowledge",
+      "path": "docs/feature-guide-screens/knowledge.png"
+    },
+    {
+      "id": "agent",
+      "route": "/app/agent",
+      "path": "docs/feature-guide-screens/agent.png"
+    },
+    {
+      "id": "chat",
+      "route": "/chat/kaapi-kudla",
+      "path": "docs/feature-guide-screens/chat.png"
+    },
+    {
+      "id": "automations",
+      "route": "/app/automations",
+      "path": "docs/feature-guide-screens/automations.png"
+    },
+    {
+      "id": "analytics",
+      "route": "/app/analytics",
+      "path": "docs/feature-guide-screens/analytics.png"
+    },
+    {
+      "id": "usage",
+      "route": "/app/usage",
+      "path": "docs/feature-guide-screens/usage.png"
+    },
+    {
+      "id": "activity",
+      "route": "/app/activity",
+      "path": "docs/feature-guide-screens/activity.png"
+    },
+    {
+      "id": "settings",
+      "route": "/app/settings",
+      "path": "docs/feature-guide-screens/settings.png"
+    },
+    {
+      "id": "design",
+      "route": "/app/design-system",
+      "path": "docs/feature-guide-screens/design.png"
+    },
+    {
+      "id": "admin",
+      "route": "/admin",
+      "path": "docs/feature-guide-screens/admin.png"
+    },
+    {
+      "id": "closing",
+      "route": "/",
+      "path": "docs/feature-guide-screens/closing.png"
+    }
+  ],
+  "errors": [],
+  "notes": "Read-only navigation and demo login only; no shared data reset or commerce mutation.",
+  "secondarySources": [
+    {
+      "id": "dashboard-table",
+      "path": "docs/feature-guide-screens/dashboard-table.png",
+      "route": "/app \u2014 Show as table"
+    },
+    {
+      "id": "orders-detail",
+      "path": "docs/feature-guide-screens/orders-detail.png",
+      "route": "/app/orders/:realOrderId"
+    },
+    {
+      "id": "customers-detail",
+      "path": "docs/feature-guide-screens/customers-detail.png",
+      "route": "/app/customers/:realCustomerId"
+    }
+  ]
+}

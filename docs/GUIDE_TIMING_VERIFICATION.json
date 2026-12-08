@@ -1,0 +1,9 @@
+{
+  "shotsChecked": 23,
+  "totalVideoFrames": 6061,
+  "maxCumulativeCutErrorSeconds": 0.02,
+  "captionCues": 58,
+  "chapterCues": 20,
+  "scriptTokenCoverage": 0.9806,
+  "withinSegmentChapterInterpolations": []
+}

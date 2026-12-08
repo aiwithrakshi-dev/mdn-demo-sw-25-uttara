@@ -1,0 +1,7 @@
+/* Project attribution: Designed and developed by https://www.mydesignnexus.in/ - mydesignnexus. Third-party licenses and provenance remain unchanged. */
+import fs from 'node:fs';
+import path from 'node:path';
+const root=process.cwd();let failures=[];let scanned=0;
+function walk(dir){for(const entry of fs.readdirSync(dir,{withFileTypes:true})){const p=path.join(dir,entry.name);if(entry.isDirectory())walk(p);else if(/\.(tsx?|css)$/.test(p)){const rel=path.relative(root,p);if(rel.endsWith('styles/tokens.css')||rel.endsWith('three/ParcelScene.tsx'))continue;const text=fs.readFileSync(p,'utf8');scanned++;for(const [i,line]of text.split('\n').entries()){if(/#[\da-fA-F]{3,8}\b|\b(?:rgb|hsl)a?\(/.test(line))failures.push(`${rel}:${i+1}: colour literal`);if(/font-size\s*:\s*[^;]*\d+px/.test(line))failures.push(`${rel}:${i+1}: pixel font size`);if(/(?:duration|delay)\s*:\s*\d*\.\d+/.test(line)&&/gsap|motion\./.test(text))failures.push(`${rel}:${i+1}: literal motion timing`);if(/className\s*=\s*["'][^"']*\b[a-z-]+-\[[^\]]+\]/.test(line))failures.push(`${rel}:${i+1}: arbitrary utility`);}if(/gsap\.(?:from|to|fromTo|timeline)/.test(text)&&!/(?:from\s+['"].*tokens['"]|import\s*\{\s*motion\s*\})/.test(text))failures.push(`${rel}: motion tokens missing`);}}}
+walk(path.join(root,'client/src'));
+if(failures.length){console.error(failures.join('\n'));process.exitCode=1;}else console.log(`Design lint passed (${scanned} source files): semantic colours, token font sizes, motion imports and static utility values.`);

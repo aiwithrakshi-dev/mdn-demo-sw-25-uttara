@@ -1,0 +1,263 @@
+WEBVTT
+
+1
+00:00:00.200 --> 00:00:03.720 line:82% size:85%
+Uttara is a support workspace for Indian direct-to-consumer brands.
+
+2
+00:00:03.720 --> 00:00:07.540 line:82% size:85%
+This application is designed and developed by MyDesignNexus.
+
+3
+00:00:07.540 --> 00:00:12.340 line:82% size:85%
+This guide follows the real demo screens using sample data and AI
+narration.
+
+4
+00:00:12.340 --> 00:00:16.059 line:82% size:85%
+Sign in with a demo account or create a brand workspace.
+
+5
+00:00:16.059 --> 00:00:18.860 line:82% size:85%
+Password recovery and invitation routes are available.
+
+6
+00:00:18.860 --> 00:00:25.640 line:82% size:85%
+Owners, support leads, agents, analysts, and platform administrators
+have different access permissions.
+
+7
+00:00:25.640 --> 00:00:32.780 line:82% size:85%
+Onboarding collects the brand name, simulated store and courier,
+returns policy, agent tone, and languages.
+
+8
+00:00:32.780 --> 00:00:36.760 line:82% size:85%
+These are demo connections, not live integrations that send customer
+messages.
+
+9
+00:00:36.760 --> 00:00:43.720 line:82% size:85%
+The dashboard shows workspace conversation totals, AI and human
+handling, current lanes, and recent activity.
+
+10
+00:00:43.720 --> 00:00:48.180 line:82% size:85%
+Change the reporting period, switch the chart to a table, or export
+the report.
+
+11
+00:00:48.180 --> 00:00:52.960 line:82% size:85%
+The inbox brings conversation history, order context, and replies
+together.
+
+12
+00:00:52.960 --> 00:00:57.420 line:82% size:85%
+This verified customer receives an order update in Kannada from stored
+order facts.
+
+13
+00:00:57.420 --> 00:01:01.260 line:82% size:85%
+Reply, add an internal note, or take over from AI.
+
+14
+00:01:01.260 --> 00:01:08.220 line:82% size:85%
+The live board groups conversations into AI handling, waiting for the
+customer, needs human, and resolved.
+
+15
+00:01:08.220 --> 00:01:10.760 line:82% size:85%
+Filter channels and open the conversation.
+
+16
+00:01:10.760 --> 00:01:15.480 line:82% size:85%
+Manual resolution is human work, not proof of an AI-only billable
+outcome.
+
+17
+00:01:15.480 --> 00:01:18.760 line:82% size:85%
+Orders provides a searchable ledger of sample orders.
+
+18
+00:01:18.760 --> 00:01:24.140 line:82% size:85%
+Open a record to inspect items, payment mode, delivery status, and
+shipment scans.
+
+19
+00:01:24.140 --> 00:01:26.920 line:82% size:85%
+The simulated data is separate from real commerce providers.
+
+20
+00:01:26.920 --> 00:01:30.740 line:82% size:85%
+Returns lists the workspace's return and exchange records.
+
+21
+00:01:30.740 --> 00:01:34.580 line:82% size:85%
+It is an operational view, not a promise that every return journey is
+automated.
+
+22
+00:01:34.580 --> 00:01:37.540 line:82% size:85%
+Real refunds and payment execution are not part of this demo.
+
+23
+00:01:37.540 --> 00:01:41.440 line:82% size:85%
+Customers keeps customer profiles and linked orders in one place.
+
+24
+00:01:41.440 --> 00:01:43.640 line:82% size:85%
+Open a profile to inspect its history.
+
+25
+00:01:43.640 --> 00:01:49.280 line:82% size:85%
+Access is tenant-scoped, and unverified public visitors must not
+receive private order details.
+
+26
+00:01:49.280 --> 00:01:53.140 line:82% size:85%
+Knowledge stores the brand's published policies and answer sources.
+
+27
+00:01:53.140 --> 00:01:58.020 line:82% size:85%
+Edit and publish an article so the agent can ground supported answers
+in saved content.
+
+28
+00:01:58.020 --> 00:02:01.220 line:82% size:85%
+Translation history and suggestions are not fully implemented.
+
+29
+00:02:01.220 --> 00:02:04.400 line:82% size:85%
+The AI agent page holds skills and guardrails.
+
+30
+00:02:04.400 --> 00:02:08.160 line:82% size:85%
+Configure supported reply behavior and use the simulator to test it.
+
+31
+00:02:08.160 --> 00:02:12.360 line:82% size:85%
+The working order status path supports English, Hindi, and Kannada.
+
+32
+00:02:12.360 --> 00:02:14.740 line:82% size:85%
+Not every commerce intent is complete.
+
+33
+00:02:14.740 --> 00:02:18.940 line:82% size:85%
+The chat simulator lets you choose a language and try a customer
+question.
+
+34
+00:02:18.940 --> 00:02:21.240 line:82% size:85%
+Order details require verification.
+
+35
+00:02:21.240 --> 00:02:23.600 line:82% size:85%
+It is a safe test environment.
+
+36
+00:02:23.600 --> 00:02:26.620 line:82% size:85%
+No real WhatsApp, Instagram, or courier messages are sent.
+
+37
+00:02:26.620 --> 00:02:30.160 line:82% size:85%
+Automations shows saved templates and configuration.
+
+38
+00:02:30.160 --> 00:02:36.640 line:82% size:85%
+Full event-driven COD, delivery rescue, cart recovery, quiet hour, and
+opt-out workflows remain unfinished.
+
+39
+00:02:36.640 --> 00:02:41.360 line:82% size:85%
+A configured template should not be mistaken for an operating
+production automation.
+
+40
+00:02:41.360 --> 00:02:47.040 line:82% size:85%
+Analytics presents conversation volume, lanes, daily detail, and top
+intents.
+
+41
+00:02:47.040 --> 00:02:49.800 line:82% size:85%
+Change the period and inspect the table as well as the charts.
+
+42
+00:02:49.800 --> 00:02:54.380 line:82% size:85%
+These views describe the current sample workspace, not promised
+business results.
+
+43
+00:02:54.380 --> 00:02:58.580 line:82% size:85%
+Usage explains counted resolutions, their reasons, and disputes.
+
+44
+00:02:58.580 --> 00:03:03.340 line:82% size:85%
+The display rate is six rupees per eligible resolution, and the amount
+is an estimate only.
+
+45
+00:03:03.340 --> 00:03:04.460 line:82% size:85%
+Nothing is charged.
+
+46
+00:03:04.460 --> 00:03:08.880 line:82% size:85%
+Human assistance and unsuccessful answers must not become AI-only
+charges.
+
+47
+00:03:08.880 --> 00:03:11.680 line:82% size:85%
+Activity records workspace events for review.
+
+48
+00:03:11.680 --> 00:03:16.440 line:82% size:85%
+Use it to follow changes in support actions alongside the conversation
+history and resolution reasons.
+
+49
+00:03:16.440 --> 00:03:20.940 line:82% size:85%
+Settings contains brand, connections, team, account, and data
+controls.
+
+50
+00:03:20.940 --> 00:03:22.580 line:82% size:85%
+The connections are simulated.
+
+51
+00:03:22.580 --> 00:03:29.880 line:82% size:85%
+Business hours and handoff settings routes currently use a general
+settings fallback rather than their complete dedicated production
+interfaces.
+
+52
+00:03:29.880 --> 00:03:34.460 line:82% size:85%
+The design system documents the warm colors, typography, and shared
+controls.
+
+53
+00:03:34.460 --> 00:03:39.900 line:82% size:85%
+Layouts adapt across phone, tablet, and desktop widths with dark mode
+and reduced motion behavior.
+
+54
+00:03:39.900 --> 00:03:45.220 line:82% size:85%
+Platform administrators have a separate overview of organizations,
+users, and system status.
+
+55
+00:03:45.220 --> 00:03:48.540 line:82% size:85%
+Ordinary brand users cannot access this operational console.
+
+56
+00:03:48.540 --> 00:03:52.920 line:82% size:85%
+This is a functional demo, not a completed production commerce
+platform.
+
+57
+00:03:52.920 --> 00:03:56.560 line:82% size:85%
+Explore the working screens and the documented limitations.
+
+58
+00:03:56.560 --> 00:04:02.180 line:82% size:85%
+Designed and developed by MyDesignNexus at mydesignnexus.in.
+

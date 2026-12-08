@@ -1,0 +1,68 @@
+/* Project attribution: Designed and developed by https://www.mydesignnexus.in/ - mydesignnexus. Third-party licenses and provenance remain unchanged. */
+.site-attribution {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  min-width: 0;
+  padding: var(--s-4) max(var(--s-6), env(safe-area-inset-left))
+    calc(var(--s-4) + env(safe-area-inset-bottom))
+    max(var(--s-6), env(safe-area-inset-right));
+  border-top: 1px solid var(--line);
+  background: var(--canvas);
+  color: var(--ink-2);
+  font-size: var(--text-label);
+  line-height: var(--leading-label);
+  text-align: center;
+}
+
+.site-attribution p {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.site-attribution__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  max-width: 100%;
+  padding: var(--s-2) var(--s-1);
+  color: var(--primary);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  vertical-align: middle;
+}
+
+.site-attribution__link:hover {
+  color: var(--ink);
+}
+
+.site-attribution__link:focus-visible {
+  border-radius: var(--r-input);
+}
+
+@media (max-width: 650px) {
+  .site-attribution {
+    padding-inline: max(var(--s-4), env(safe-area-inset-left));
+    padding-right: max(var(--s-4), env(safe-area-inset-right));
+    padding-bottom: calc(var(--s-4) + env(safe-area-inset-bottom));
+  }
+
+  .site-attribution p {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    column-gap: var(--s-1);
+  }
+}
+
+@media (max-width: 900px) {
+  .site-attribution {
+    /* Keep the fixed mobile navigation from covering this normal-flow footer. */
+    margin-bottom: calc(64px + env(safe-area-inset-bottom));
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "duration": 43,
+  "language": "eng",
+  "segments": [
+    {
+      "start": 0.28,
+      "end": 4.3,
+      "text": "Here's a quick look at Uttara, a support workspace for Indian direct-to-consumer brands."
+    },
+    {
+      "start": 4.3,
+      "end": 8.18,
+      "text": "The dashboard brings your conversations and usage into one view."
+    },
+    {
+      "start": 8.18,
+      "end": 15.46,
+      "text": "In the inbox, a verified customer receives an order update in Kannada, grounded in the stored order and courier information."
+    },
+    {
+      "start": 15.46,
+      "end": 22.26,
+      "text": "The live board separates AI handling, customer waiting, human help, and resolved conversations."
+    },
+    {
+      "start": 22.26,
+      "end": 25.68,
+      "text": "Your team can take over when personal attention matters."
+    },
+    {
+      "start": 25.68,
+      "end": 32.72,
+      "text": "Usage shows the resolution count, the display rate, and the estimated amount with reasons available for review."
+    },
+    {
+      "start": 32.72,
+      "end": 36.58,
+      "text": "Nothing is charged and no real messages are sent in this demo."
+    },
+    {
+      "start": 36.58,
+      "end": 39.82,
+      "text": "Try the workspace to explore what works today."
+    },
+    {
+      "start": 39.82,
+      "end": 42.64,
+      "text": "Full commerce automations remain under development."
+    }
+  ],
+  "full_text": "Here's a quick look at Uttara, a support workspace for Indian direct-to-consumer brands. The dashboard brings your conversations and usage into one view. In the inbox, a verified customer receives an order update in Kannada, grounded in the stored order and courier information. The live board separates AI handling, customer waiting, human help, and resolved conversations. Your team can take over when personal attention matters. Usage shows the resolution count, the display rate, and the estimated amount with reasons available for review. Nothing is charged and no real messages are sent in this demo. Try the workspace to explore what works today. Full commerce automations remain under development."
+}

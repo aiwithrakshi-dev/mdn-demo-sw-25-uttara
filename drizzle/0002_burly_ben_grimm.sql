@@ -1,0 +1,2 @@
+-- Project attribution: Designed and developed by https://www.mydesignnexus.in/ - mydesignnexus. Third-party licenses and provenance remain unchanged.
+ALTER TABLE `uttara_conversations` ADD `visitor_token_hash` varchar(64);

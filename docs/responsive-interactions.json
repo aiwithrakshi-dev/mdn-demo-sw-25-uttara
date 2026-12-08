@@ -1,0 +1,185 @@
+{
+  "createdAt": "2026-12-04T05:10:04.622Z",
+  "results": [
+    {
+      "width": 360,
+      "theme": "light",
+      "name": "review playback, captions, keyboard and lazy loading",
+      "status": "pass"
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "name": "dashboard table scroll containment",
+      "status": "pass"
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "name": "mobile navigation opening and Escape",
+      "status": "pass"
+    },
+    {
+      "width": 360,
+      "theme": "light",
+      "name": "inbox customer drawer and composer wrapping",
+      "status": "pass"
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "name": "review playback, captions, keyboard and lazy loading",
+      "status": "pass"
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "name": "dashboard table scroll containment",
+      "status": "pass"
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "name": "mobile navigation opening and Escape",
+      "status": "pass"
+    },
+    {
+      "width": 360,
+      "theme": "dark",
+      "name": "inbox customer drawer and composer wrapping",
+      "status": "pass"
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "name": "review playback, captions, keyboard and lazy loading",
+      "status": "pass"
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "name": "dashboard table scroll containment",
+      "status": "pass"
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "name": "mobile navigation opening and Escape",
+      "status": "pass"
+    },
+    {
+      "width": 768,
+      "theme": "light",
+      "name": "inbox customer drawer and composer wrapping",
+      "status": "pass"
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "name": "review playback, captions, keyboard and lazy loading",
+      "status": "pass"
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "name": "dashboard table scroll containment",
+      "status": "pass"
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "name": "mobile navigation opening and Escape",
+      "status": "pass"
+    },
+    {
+      "width": 768,
+      "theme": "dark",
+      "name": "inbox customer drawer and composer wrapping",
+      "status": "pass"
+    },
+    {
+      "width": 1024,
+      "theme": "light",
+      "name": "review playback, captions, keyboard and lazy loading",
+      "status": "pass"
+    },
+    {
+      "width": 1024,
+      "theme": "light",
+      "name": "dashboard table scroll containment",
+      "status": "pass"
+    },
+    {
+      "width": 1024,
+      "theme": "light",
+      "name": "inbox customer drawer and composer wrapping",
+      "status": "pass"
+    },
+    {
+      "width": 1024,
+      "theme": "dark",
+      "name": "review playback, captions, keyboard and lazy loading",
+      "status": "pass"
+    },
+    {
+      "width": 1024,
+      "theme": "dark",
+      "name": "dashboard table scroll containment",
+      "status": "pass"
+    },
+    {
+      "width": 1024,
+      "theme": "dark",
+      "name": "inbox customer drawer and composer wrapping",
+      "status": "pass"
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "name": "review playback, captions, keyboard and lazy loading",
+      "status": "pass"
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "name": "dashboard table scroll containment",
+      "status": "pass"
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "name": "inbox customer drawer and composer wrapping",
+      "status": "pass"
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "name": "review playback, captions, keyboard and lazy loading",
+      "status": "pass"
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "name": "dashboard table scroll containment",
+      "status": "pass"
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "name": "inbox customer drawer and composer wrapping",
+      "status": "pass"
+    },
+    {
+      "width": 1440,
+      "theme": "light",
+      "name": "landing-to-Live SPA style isolation",
+      "status": "pass"
+    },
+    {
+      "width": 1440,
+      "theme": "dark",
+      "name": "landing-to-Live SPA style isolation",
+      "status": "pass"
+    }
+  ]
+}

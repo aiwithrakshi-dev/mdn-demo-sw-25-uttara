@@ -1,0 +1,23 @@
+# Outstanding production work
+
+The requested specification is larger than the implemented demo. These items are unfinished because their supporting models, workflows or measurements have not been built or executed—not because Manus requires an external database, provider account or AI key. No unchecked requirement is waived.
+
+| Priority | Gap | Exact next step |
+|---|---|---|
+| 1 | Incomplete commerce/tool domain | Add migrations for products/variants/size charts, carts, shipment scans/NDR, webhook events, outbox, automation runs and KB suggestions; implement transaction-scoped tools for return eligibility, stock-backed exchanges/pickups, COD confirm/cancel/call flags, rescheduling/address changes and cart restoration. Validate three-language flows before enabling outcome claims. |
+| 1 | Durable automation, consent and opt-outs | Build atomic work claiming and an outbox with per-customer daily quotas, Asia/Kolkata quiet hours, immediate STOP/band karo/ಬೇಡ opt-outs and stop-on-action. Add the specified courier, automation, delivery and rollup jobs with durable execution and job-run records; do not rely on a hibernating container's cron alone. |
+| 1 | Resolution completeness | Store durable verification independently from the outcome, add topic/reopen and CSAT models, and transactionally connect each real tool result to a defined outcome. Test concurrent updates, confirmation/rating, same-topic reopening and disputes against live MySQL. Existing pure rule tests are not a substitute. |
+| 2 | Seed volumes and realism | Expand the deterministic relative-date seed to 40–120 products, 2,500–5,000 orders, 3,000–5,000 conversations, 1,500 carts and 25–40 translated KB articles per brand, including requested status/language distributions. Benchmark before increasing the public sample. Current seed has 36 orders, 30 conversations and 10 articles per brand. |
+| 2 | Knowledge and settings | Add paragraph-level multilingual retrieval coverage checks, translated article fields, edit/version history and agent-suggestion approval. Implement dedicated business-hours/handoff settings and typed workspace deletion instead of generic brand-settings fallback. Complete own-agent statistics, analytics tables/comparisons and URL-persisted filters. |
+| 2 | Full landing story and 3D budget | Build real Bubble-to-texture phone chat, failed-parcel rescue/delivery choreography and pinned Ask/Answer/Rescue/Resolve transitions. Reduce the combined 254.19 KB gzip 3D payload below 220 KB. Keep posters accessible and first paint independent of WebGL. |
+| 2 | Production verification | Execute fresh-brand onboarding, lockout/recovery/invite journeys, all commerce tools and automation timing; run every route in all four widths, both themes, empty and worst-case states; add image-diff baselines and screen-reader/keyboard audits. Measure Lighthouse, LCP/INP/CLS, reply p95 and 200-updates/minute traces. |
+| 3 | Full design tooling and skill imports | Finish the exact required shared-component states and motion replay guide; install the specified ESLint/Tailwind plugin checks, format the codebase, remove unused starter dependencies, confirm account-level skill imports and complete the required skill read-through record. Local cloning is not proof of account installation. |
+| 3 | SEO and operational configuration | Prerender public landing/legal HTML, add route-specific initial metadata and correct missing-route statuses; configure canonical/social URLs only from the actual published origin. Review app-only routes in sitemap/robots behavior. Add validated environment configuration, request IDs, structured HTTP logging and documented restore/monitoring procedures. |
+
+## Delivery evidence limits
+
+The recordings show the actual implemented interface. The Live recording uses a manual Resolve action; it does not prove an AI-only billable resolution. The landing recording is not the complete specified scroll story. Tests and security rechecks are scoped evidence, not a certification that all production behavior is complete. Read `ACCEPTANCE.md`, `TEST_REPORT.md`, `AUDIT_REPORT.md` and `DESIGN_CONFORMANCE.md` together.
+
+## Attribution update: retained shared touch-target findings
+
+The loaded-page branding audit passes exact URL/footer placement, no overflow and serious/critical axe checks in28 cases. Its broader control-size scan flags26 cases with existing shared/inline controls below44px. These are not failures of the new attribution link or chapter buttons and are not represented as resolved. Next step: enlarge affected wordmark, inline/auth/legal links, demo-chip and sidebar hit areas to44px and rerun affected routes; exact dimensions are in branding-ui-results.json. Original production gaps above remain unchanged.
